@@ -9,7 +9,7 @@ export default function Hero() {
 
   const videoRef = useRef<HTMLVideoElement>(null);
   const observerRef = useRef<IntersectionObserver | null>(null);
-  const animationFrameRef = useRef<number>();
+  const animationFrameRef = useRef<number | undefined>(undefined);
 
   // Memoize videos array
   const videos = useMemo(
@@ -184,7 +184,6 @@ export default function Hero() {
             objectFit: "cover",
             willChange: "transform", // Performance optimization
           }}
-          loading="eager" // Prioritize video loading
         />
 
         {/* Optimized overlays - Reduced paint complexity */}
