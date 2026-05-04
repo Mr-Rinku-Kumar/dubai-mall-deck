@@ -19,7 +19,7 @@ export default function LuxurySection() {
   return (
     <section id="luxury" ref={ref} style={{ minHeight:"100vh", position:"relative", overflow:"hidden", display:"flex", alignItems:"center" }}>
       <div style={{ position:"absolute", inset:0 }}>
-        <img src="/images/luxury.png" alt="Luxury" style={{ width:"100%", height:"100%", objectFit:"cover" }} />
+        <img src="/images/luxury.jpg" alt="Luxury" style={{ width:"100%", height:"100%", objectFit:"cover" }} />
         <div style={{ position:"absolute", inset:0, background:"linear-gradient(to right,rgba(10,10,10,0.97) 0%,rgba(10,10,10,0.7) 55%,rgba(10,10,10,0.25) 100%)" }} />
         <div style={{ position:"absolute", inset:0, background:"radial-gradient(ellipse at 75% 50%,rgba(201,168,76,0.07) 0%,transparent 60%)" }} />
       </div>
