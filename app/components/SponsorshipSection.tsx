@@ -81,7 +81,7 @@ export default function SponsorshipSection() {
         </div>
 
         {/* Tiers + Audience */}
-        <div className="grid-2" style={{ gap:"clamp(32px,5vw,64px)", alignItems:"start" }}>
+        <div className="" style={{ gap:"clamp(32px,5vw,64px)", alignItems:"start" }}>
           {/* Left: tier detail */}
           <div>
             {/* Tab */}
