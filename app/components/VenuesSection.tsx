@@ -18,7 +18,7 @@ const venues = [
   {
     id:"icerink", name:"Olympic Ice Rink", icon:"⛸️",
     cap:"2,000 seated", type:"Sports · Corporate · Entertainment",
-    img:"/images/Icerink.jpg",
+    img:"/images/IceRink.jpg",
     desc:"Full Olympic-standard 60m × 30m ice surface available for exclusive hire. Ice resurfacing, AV system, LED scoreboards, and a dedicated sound system included. Naming rights available year-round.",
     specs:[
       {l:"Size",v:"60m × 30m (Olympic)"},
