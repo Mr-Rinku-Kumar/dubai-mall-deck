@@ -5,7 +5,7 @@ const venues = [
   {
     id:"fountain", name:"Dubai Fountain Stage", icon:"💧",
     cap:"10,000+ outdoor", type:"Concerts · Festivals · Launch Events",
-    img:"/images/fountain.png",
+    img:"/images/fountain.jpg",
     desc:"The world's largest choreographed fountain as your backdrop. An outdoor stage on the Burj Lake with the iconic Burj Khalifa and Dubai skyline. No other event venue on Earth offers this visual drama.",
     specs:[
       {l:"Capacity",v:"10,000+ standing"},
@@ -18,7 +18,7 @@ const venues = [
   {
     id:"icerink", name:"Olympic Ice Rink", icon:"⛸️",
     cap:"2,000 seated", type:"Sports · Corporate · Entertainment",
-    img:"/images/icerink.png",
+    img:"/images/icerink.jpg",
     desc:"Full Olympic-standard 60m × 30m ice surface available for exclusive hire. Ice resurfacing, AV system, LED scoreboards, and a dedicated sound system included. Naming rights available year-round.",
     specs:[
       {l:"Size",v:"60m × 30m (Olympic)"},
@@ -31,7 +31,7 @@ const venues = [
   {
     id:"atrium", name:"Grand Atrium", icon:"🏛️",
     cap:"5,000+ visitors", type:"Exhibitions · Activations · Launches",
-    img:"/images/atrium.png",
+    img:"/images/atrium.jpg",
     desc:"The Dubai Mall's vast multi-level Grand Atrium is the most photographed indoor retail space in the world. 288,000 daily visitors pass through this space — it is the ultimate high-impact brand stage.",
     specs:[
       {l:"Footfall",v:"288,000 daily"},
@@ -44,7 +44,7 @@ const venues = [
   {
     id:"expo", name:"Expo & Convention Space", icon:"🎪",
     cap:"3,000+ seated / 8,000 standing", type:"Conventions · Trade Shows · Galas",
-    img:"/images/expo.png",
+    img:"/images/expo.jpg",
     desc:"Flexible, column-free convention and exhibition spaces designed for corporate events, trade shows, awards galas, and large-scale branded activations. Adjacent to hotels and integrated transport links.",
     specs:[
       {l:"Main Hall",v:"5,000 m²"},
